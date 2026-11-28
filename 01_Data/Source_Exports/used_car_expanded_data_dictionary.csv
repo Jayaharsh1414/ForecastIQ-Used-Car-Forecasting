@@ -1,0 +1,16 @@
+variable,fred_series_id,description,role
+used_cars_cpi,CUSR0000SETA02,Used Cars and Trucks CPI — target,Target
+unemployment_rate,UNRATE,US unemployment rate,Predictor
+industrial_production,INDPRO,Industrial production index,Predictor
+all_items_cpi,CPIAUCSL,Consumer Price Index for All Urban Consumers,Predictor
+prime_rate,MPRIME,Bank prime loan rate,Predictor
+consumer_sentiment,UMCSENT,University of Michigan consumer sentiment,Predictor
+federal_funds_rate,FEDFUNDS,Effective federal funds rate,Predictor
+personal_consumption,PCE,Personal consumption expenditures,Predictor
+personal_income,PI,Personal income,Predictor
+personal_saving_rate,PSAVERT,Personal saving rate,Predictor
+gasoline_cpi,CUSR0000SETB01,Gasoline CPI,Predictor
+new_vehicles_cpi,CUSR0000SETA01,New vehicles CPI,Predictor
+vehicle_parts_cpi,CUSR0000SETC,Motor vehicle parts and equipment CPI,Predictor
+total_vehicle_sales,TOTALSA,"Total vehicle sales, SAAR",Predictor
+consumer_credit,TOTALSL,Total consumer credit owned and securitized,Predictor

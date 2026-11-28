@@ -1,0 +1,2 @@
+model,n_observed,MAE,RMSE,MAPE_pct,sMAPE_pct,mean_error_actual_minus_predicted
+"SARIMA(0, 1, 1)x(0, 1, 1, 12)",11,4.4668,4.8306,2.4732,2.4384,-4.2216

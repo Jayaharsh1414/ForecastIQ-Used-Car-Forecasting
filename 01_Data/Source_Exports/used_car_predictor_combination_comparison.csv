@@ -1,0 +1,1472 @@
+predictor_count,predictors,observations,start,end,target_coverage_pct
+0,(target only),886,1953-01-01,2026-10-01,100.0
+1,industrial_production,886,1953-01-01,2026-10-01,100.0
+1,prime_rate,886,1953-01-01,2026-10-01,100.0
+1,new_vehicles_cpi,886,1953-01-01,2026-10-01,100.0
+2,"industrial_production, prime_rate",886,1953-01-01,2026-10-01,100.0
+2,"industrial_production, new_vehicles_cpi",886,1953-01-01,2026-10-01,100.0
+2,"prime_rate, new_vehicles_cpi",886,1953-01-01,2026-10-01,100.0
+3,"industrial_production, prime_rate, new_vehicles_cpi",886,1953-01-01,2026-10-01,100.0
+1,unemployment_rate,885,1953-01-01,2026-10-01,99.89
+1,all_items_cpi,885,1953-01-01,2026-10-01,99.89
+1,consumer_credit,885,1953-01-01,2026-09-01,99.89
+2,"unemployment_rate, industrial_production",885,1953-01-01,2026-10-01,99.89
+2,"unemployment_rate, all_items_cpi",885,1953-01-01,2026-10-01,99.89
+2,"unemployment_rate, prime_rate",885,1953-01-01,2026-10-01,99.89
+2,"unemployment_rate, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+2,"industrial_production, all_items_cpi",885,1953-01-01,2026-10-01,99.89
+2,"industrial_production, consumer_credit",885,1953-01-01,2026-09-01,99.89
+2,"all_items_cpi, prime_rate",885,1953-01-01,2026-10-01,99.89
+2,"all_items_cpi, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+2,"prime_rate, consumer_credit",885,1953-01-01,2026-09-01,99.89
+2,"new_vehicles_cpi, consumer_credit",885,1953-01-01,2026-09-01,99.89
+3,"unemployment_rate, industrial_production, all_items_cpi",885,1953-01-01,2026-10-01,99.89
+3,"unemployment_rate, industrial_production, prime_rate",885,1953-01-01,2026-10-01,99.89
+3,"unemployment_rate, industrial_production, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+3,"unemployment_rate, all_items_cpi, prime_rate",885,1953-01-01,2026-10-01,99.89
+3,"unemployment_rate, all_items_cpi, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+3,"unemployment_rate, prime_rate, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+3,"industrial_production, all_items_cpi, prime_rate",885,1953-01-01,2026-10-01,99.89
+3,"industrial_production, all_items_cpi, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+3,"industrial_production, prime_rate, consumer_credit",885,1953-01-01,2026-09-01,99.89
+3,"industrial_production, new_vehicles_cpi, consumer_credit",885,1953-01-01,2026-09-01,99.89
+3,"all_items_cpi, prime_rate, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+3,"prime_rate, new_vehicles_cpi, consumer_credit",885,1953-01-01,2026-09-01,99.89
+4,"unemployment_rate, industrial_production, all_items_cpi, prime_rate",885,1953-01-01,2026-10-01,99.89
+4,"unemployment_rate, industrial_production, all_items_cpi, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+4,"unemployment_rate, industrial_production, prime_rate, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+4,"unemployment_rate, all_items_cpi, prime_rate, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+4,"industrial_production, all_items_cpi, prime_rate, new_vehicles_cpi",885,1953-01-01,2026-10-01,99.89
+4,"industrial_production, prime_rate, new_vehicles_cpi, consumer_credit",885,1953-01-01,2026-09-01,99.89
+2,"unemployment_rate, consumer_credit",884,1953-01-01,2026-09-01,99.77
+2,"all_items_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"unemployment_rate, industrial_production, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"unemployment_rate, all_items_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"unemployment_rate, prime_rate, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"unemployment_rate, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"industrial_production, all_items_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"all_items_cpi, prime_rate, consumer_credit",884,1953-01-01,2026-09-01,99.77
+3,"all_items_cpi, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"unemployment_rate, industrial_production, all_items_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"unemployment_rate, industrial_production, prime_rate, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"unemployment_rate, industrial_production, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"unemployment_rate, all_items_cpi, prime_rate, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"unemployment_rate, all_items_cpi, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"unemployment_rate, prime_rate, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"industrial_production, all_items_cpi, prime_rate, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"industrial_production, all_items_cpi, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+4,"all_items_cpi, prime_rate, new_vehicles_cpi, consumer_credit",884,1953-01-01,2026-09-01,99.77
+1,federal_funds_rate,868,1954-07-01,2026-10-01,97.97
+2,"industrial_production, federal_funds_rate",868,1954-07-01,2026-10-01,97.97
+2,"prime_rate, federal_funds_rate",868,1954-07-01,2026-10-01,97.97
+2,"federal_funds_rate, new_vehicles_cpi",868,1954-07-01,2026-10-01,97.97
+3,"industrial_production, prime_rate, federal_funds_rate",868,1954-07-01,2026-10-01,97.97
+3,"industrial_production, federal_funds_rate, new_vehicles_cpi",868,1954-07-01,2026-10-01,97.97
+3,"prime_rate, federal_funds_rate, new_vehicles_cpi",868,1954-07-01,2026-10-01,97.97
+4,"industrial_production, prime_rate, federal_funds_rate, new_vehicles_cpi",868,1954-07-01,2026-10-01,97.97
+2,"unemployment_rate, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+2,"all_items_cpi, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+2,"federal_funds_rate, consumer_credit",867,1954-07-01,2026-09-01,97.86
+3,"unemployment_rate, industrial_production, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+3,"unemployment_rate, all_items_cpi, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+3,"unemployment_rate, prime_rate, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+3,"unemployment_rate, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+3,"industrial_production, all_items_cpi, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+3,"industrial_production, federal_funds_rate, consumer_credit",867,1954-07-01,2026-09-01,97.86
+3,"all_items_cpi, prime_rate, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+3,"all_items_cpi, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+3,"prime_rate, federal_funds_rate, consumer_credit",867,1954-07-01,2026-09-01,97.86
+3,"federal_funds_rate, new_vehicles_cpi, consumer_credit",867,1954-07-01,2026-09-01,97.86
+4,"unemployment_rate, industrial_production, all_items_cpi, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+4,"unemployment_rate, industrial_production, prime_rate, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+4,"unemployment_rate, industrial_production, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+4,"unemployment_rate, all_items_cpi, prime_rate, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+4,"unemployment_rate, prime_rate, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+4,"industrial_production, all_items_cpi, prime_rate, federal_funds_rate",867,1954-07-01,2026-10-01,97.86
+4,"industrial_production, all_items_cpi, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+4,"industrial_production, prime_rate, federal_funds_rate, consumer_credit",867,1954-07-01,2026-09-01,97.86
+4,"industrial_production, federal_funds_rate, new_vehicles_cpi, consumer_credit",867,1954-07-01,2026-09-01,97.86
+4,"all_items_cpi, prime_rate, federal_funds_rate, new_vehicles_cpi",867,1954-07-01,2026-10-01,97.86
+4,"prime_rate, federal_funds_rate, new_vehicles_cpi, consumer_credit",867,1954-07-01,2026-09-01,97.86
+3,"unemployment_rate, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+3,"all_items_cpi, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"unemployment_rate, industrial_production, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"unemployment_rate, prime_rate, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"unemployment_rate, federal_funds_rate, new_vehicles_cpi, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"industrial_production, all_items_cpi, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"all_items_cpi, prime_rate, federal_funds_rate, consumer_credit",866,1954-07-01,2026-09-01,97.74
+4,"all_items_cpi, federal_funds_rate, new_vehicles_cpi, consumer_credit",866,1954-07-01,2026-09-01,97.74
+1,personal_consumption,814,1959-01-01,2026-10-01,91.87
+1,personal_income,814,1959-01-01,2026-10-01,91.87
+1,personal_saving_rate,814,1959-01-01,2026-10-01,91.87
+2,"industrial_production, personal_consumption",814,1959-01-01,2026-10-01,91.87
+2,"industrial_production, personal_income",814,1959-01-01,2026-10-01,91.87
+2,"industrial_production, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+2,"prime_rate, personal_consumption",814,1959-01-01,2026-10-01,91.87
+2,"prime_rate, personal_income",814,1959-01-01,2026-10-01,91.87
+2,"prime_rate, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+2,"federal_funds_rate, personal_consumption",814,1959-01-01,2026-10-01,91.87
+2,"federal_funds_rate, personal_income",814,1959-01-01,2026-10-01,91.87
+2,"federal_funds_rate, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+2,"personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+2,"personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+2,"personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+2,"personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+2,"personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+2,"personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, prime_rate, personal_consumption",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, prime_rate, personal_income",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, prime_rate, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, federal_funds_rate, personal_consumption",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, federal_funds_rate, personal_income",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, federal_funds_rate, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"industrial_production, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, federal_funds_rate, personal_consumption",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, federal_funds_rate, personal_income",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, federal_funds_rate, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"prime_rate, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"federal_funds_rate, personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+3,"federal_funds_rate, personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"federal_funds_rate, personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"federal_funds_rate, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"federal_funds_rate, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"federal_funds_rate, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"personal_consumption, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+3,"personal_consumption, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"personal_consumption, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+3,"personal_income, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, federal_funds_rate, personal_consumption",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, federal_funds_rate, personal_income",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, federal_funds_rate, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, prime_rate, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, federal_funds_rate, personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, federal_funds_rate, personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, federal_funds_rate, personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, federal_funds_rate, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, federal_funds_rate, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, federal_funds_rate, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, personal_consumption, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, personal_consumption, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, personal_consumption, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"industrial_production, personal_income, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, federal_funds_rate, personal_consumption, personal_income",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, federal_funds_rate, personal_consumption, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, federal_funds_rate, personal_consumption, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, federal_funds_rate, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, federal_funds_rate, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, federal_funds_rate, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, personal_consumption, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, personal_consumption, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, personal_consumption, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"prime_rate, personal_income, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"federal_funds_rate, personal_consumption, personal_income, personal_saving_rate",814,1959-01-01,2026-10-01,91.87
+4,"federal_funds_rate, personal_consumption, personal_income, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"federal_funds_rate, personal_consumption, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"federal_funds_rate, personal_income, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+4,"personal_consumption, personal_income, personal_saving_rate, new_vehicles_cpi",814,1959-01-01,2026-10-01,91.87
+2,"unemployment_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+2,"unemployment_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+2,"unemployment_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+2,"all_items_cpi, personal_consumption",813,1959-01-01,2026-10-01,91.76
+2,"all_items_cpi, personal_income",813,1959-01-01,2026-10-01,91.76
+2,"all_items_cpi, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+2,"personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+2,"personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+2,"personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"unemployment_rate, industrial_production, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, industrial_production, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, industrial_production, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, all_items_cpi, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, all_items_cpi, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, all_items_cpi, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, prime_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, prime_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, prime_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+3,"unemployment_rate, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+3,"industrial_production, all_items_cpi, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"industrial_production, all_items_cpi, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"industrial_production, all_items_cpi, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"industrial_production, personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"industrial_production, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"industrial_production, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"all_items_cpi, prime_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, prime_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, prime_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+3,"all_items_cpi, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+3,"prime_rate, personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"prime_rate, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"prime_rate, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"federal_funds_rate, personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"federal_funds_rate, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"federal_funds_rate, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"personal_consumption, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"personal_consumption, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"personal_consumption, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"personal_income, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"personal_income, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"personal_saving_rate, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"unemployment_rate, industrial_production, all_items_cpi, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, all_items_cpi, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, all_items_cpi, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, prime_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, prime_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, prime_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, industrial_production, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, prime_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, prime_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, prime_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, all_items_cpi, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, prime_rate, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, federal_funds_rate, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, federal_funds_rate, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, federal_funds_rate, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, federal_funds_rate, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, federal_funds_rate, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, federal_funds_rate, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, personal_consumption, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, personal_consumption, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, personal_consumption, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"unemployment_rate, personal_income, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, prime_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, prime_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, prime_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, all_items_cpi, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"industrial_production, prime_rate, personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, prime_rate, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, prime_rate, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, federal_funds_rate, personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, federal_funds_rate, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, federal_funds_rate, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, personal_consumption, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, personal_consumption, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, personal_consumption, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, personal_income, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, personal_income, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"industrial_production, personal_saving_rate, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"all_items_cpi, prime_rate, federal_funds_rate, personal_consumption",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, federal_funds_rate, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, federal_funds_rate, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, prime_rate, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, federal_funds_rate, personal_consumption, personal_income",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, federal_funds_rate, personal_consumption, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, federal_funds_rate, personal_consumption, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, federal_funds_rate, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, federal_funds_rate, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, federal_funds_rate, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, personal_consumption, personal_income, personal_saving_rate",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, personal_consumption, personal_income, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, personal_consumption, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"all_items_cpi, personal_income, personal_saving_rate, new_vehicles_cpi",813,1959-01-01,2026-10-01,91.76
+4,"prime_rate, federal_funds_rate, personal_consumption, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, federal_funds_rate, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, federal_funds_rate, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, personal_consumption, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, personal_consumption, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, personal_consumption, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, personal_income, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, personal_income, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"prime_rate, personal_saving_rate, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"federal_funds_rate, personal_consumption, personal_income, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"federal_funds_rate, personal_consumption, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"federal_funds_rate, personal_consumption, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"federal_funds_rate, personal_income, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"federal_funds_rate, personal_income, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"federal_funds_rate, personal_saving_rate, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"personal_consumption, personal_income, personal_saving_rate, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"personal_consumption, personal_income, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"personal_consumption, personal_saving_rate, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+4,"personal_income, personal_saving_rate, new_vehicles_cpi, consumer_credit",813,1959-01-01,2026-09-01,91.76
+3,"unemployment_rate, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+3,"unemployment_rate, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+3,"unemployment_rate, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+3,"all_items_cpi, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+3,"all_items_cpi, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+3,"all_items_cpi, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, industrial_production, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, industrial_production, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, industrial_production, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, all_items_cpi, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, all_items_cpi, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, all_items_cpi, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, prime_rate, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, prime_rate, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, prime_rate, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, federal_funds_rate, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, federal_funds_rate, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, federal_funds_rate, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, personal_consumption, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, personal_consumption, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, personal_consumption, new_vehicles_cpi, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, personal_income, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, personal_income, new_vehicles_cpi, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"unemployment_rate, personal_saving_rate, new_vehicles_cpi, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"industrial_production, all_items_cpi, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"industrial_production, all_items_cpi, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"industrial_production, all_items_cpi, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, prime_rate, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, prime_rate, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, prime_rate, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, federal_funds_rate, personal_consumption, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, federal_funds_rate, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, federal_funds_rate, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, personal_consumption, personal_income, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, personal_consumption, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, personal_consumption, new_vehicles_cpi, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, personal_income, personal_saving_rate, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, personal_income, new_vehicles_cpi, consumer_credit",812,1959-01-01,2026-09-01,91.65
+4,"all_items_cpi, personal_saving_rate, new_vehicles_cpi, consumer_credit",812,1959-01-01,2026-09-01,91.65
+1,gasoline_cpi,718,1967-01-01,2026-10-01,81.04
+2,"industrial_production, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+2,"prime_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+2,"federal_funds_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+2,"personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+2,"personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+2,"personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+2,"gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+3,"industrial_production, prime_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"industrial_production, federal_funds_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"industrial_production, personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"industrial_production, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"industrial_production, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"industrial_production, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+3,"prime_rate, federal_funds_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"prime_rate, personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"prime_rate, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"prime_rate, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"prime_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+3,"federal_funds_rate, personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"federal_funds_rate, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"federal_funds_rate, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"federal_funds_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+3,"personal_consumption, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"personal_consumption, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"personal_consumption, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+3,"personal_income, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+3,"personal_income, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+3,"personal_saving_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, prime_rate, federal_funds_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, prime_rate, personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, prime_rate, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, prime_rate, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, prime_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, federal_funds_rate, personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, federal_funds_rate, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, federal_funds_rate, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, federal_funds_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, personal_consumption, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, personal_consumption, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, personal_consumption, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, personal_income, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, personal_income, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"industrial_production, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, federal_funds_rate, personal_consumption, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, federal_funds_rate, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, federal_funds_rate, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, federal_funds_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, personal_consumption, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, personal_consumption, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, personal_consumption, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, personal_income, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, personal_income, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"prime_rate, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"federal_funds_rate, personal_consumption, personal_income, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"federal_funds_rate, personal_consumption, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"federal_funds_rate, personal_consumption, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"federal_funds_rate, personal_income, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"federal_funds_rate, personal_income, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"federal_funds_rate, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"personal_consumption, personal_income, personal_saving_rate, gasoline_cpi",718,1967-01-01,2026-10-01,81.04
+4,"personal_consumption, personal_income, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"personal_consumption, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+4,"personal_income, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",718,1967-01-01,2026-10-01,81.04
+2,"unemployment_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+2,"all_items_cpi, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+2,"gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"unemployment_rate, industrial_production, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, all_items_cpi, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, prime_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"unemployment_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+3,"industrial_production, all_items_cpi, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"industrial_production, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"all_items_cpi, prime_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"all_items_cpi, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"all_items_cpi, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"all_items_cpi, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"all_items_cpi, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+3,"all_items_cpi, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+3,"prime_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"federal_funds_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"personal_consumption, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"personal_income, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"personal_saving_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"unemployment_rate, industrial_production, all_items_cpi, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, industrial_production, prime_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, industrial_production, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, industrial_production, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, industrial_production, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, industrial_production, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, industrial_production, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, all_items_cpi, prime_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, all_items_cpi, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, all_items_cpi, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, all_items_cpi, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, all_items_cpi, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, prime_rate, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, prime_rate, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, prime_rate, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, prime_rate, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, prime_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, federal_funds_rate, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, federal_funds_rate, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, federal_funds_rate, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, federal_funds_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, personal_consumption, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, personal_consumption, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, personal_consumption, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, personal_income, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, personal_income, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"unemployment_rate, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, all_items_cpi, prime_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, all_items_cpi, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, all_items_cpi, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, all_items_cpi, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, all_items_cpi, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, all_items_cpi, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"industrial_production, prime_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"industrial_production, federal_funds_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"industrial_production, personal_consumption, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"industrial_production, personal_income, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"industrial_production, personal_saving_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"industrial_production, gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"all_items_cpi, prime_rate, federal_funds_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, prime_rate, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, prime_rate, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, prime_rate, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, prime_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, federal_funds_rate, personal_consumption, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, federal_funds_rate, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, federal_funds_rate, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, federal_funds_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, personal_consumption, personal_income, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, personal_consumption, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, personal_consumption, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, personal_income, personal_saving_rate, gasoline_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, personal_income, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"all_items_cpi, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",717,1967-01-01,2026-10-01,80.93
+4,"prime_rate, federal_funds_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"prime_rate, personal_consumption, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"prime_rate, personal_income, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"prime_rate, personal_saving_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"prime_rate, gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"federal_funds_rate, personal_consumption, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"federal_funds_rate, personal_income, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"federal_funds_rate, personal_saving_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"federal_funds_rate, gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"personal_consumption, personal_income, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"personal_consumption, personal_saving_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"personal_consumption, gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"personal_income, personal_saving_rate, gasoline_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"personal_income, gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+4,"personal_saving_rate, gasoline_cpi, new_vehicles_cpi, consumer_credit",717,1967-01-01,2026-09-01,80.93
+3,"unemployment_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+3,"all_items_cpi, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, industrial_production, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, all_items_cpi, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, prime_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, federal_funds_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, personal_consumption, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, personal_income, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, personal_saving_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"unemployment_rate, gasoline_cpi, new_vehicles_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"industrial_production, all_items_cpi, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"all_items_cpi, prime_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"all_items_cpi, federal_funds_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"all_items_cpi, personal_consumption, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"all_items_cpi, personal_income, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"all_items_cpi, personal_saving_rate, gasoline_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+4,"all_items_cpi, gasoline_cpi, new_vehicles_cpi, consumer_credit",716,1967-01-01,2026-09-01,80.81
+1,consumer_sentiment,677,1953-02-01,2026-10-01,76.41
+2,"industrial_production, consumer_sentiment",677,1953-02-01,2026-10-01,76.41
+2,"prime_rate, consumer_sentiment",677,1953-02-01,2026-10-01,76.41
+2,"consumer_sentiment, new_vehicles_cpi",677,1953-02-01,2026-10-01,76.41
+3,"industrial_production, prime_rate, consumer_sentiment",677,1953-02-01,2026-10-01,76.41
+3,"industrial_production, consumer_sentiment, new_vehicles_cpi",677,1953-02-01,2026-10-01,76.41
+3,"prime_rate, consumer_sentiment, new_vehicles_cpi",677,1953-02-01,2026-10-01,76.41
+4,"industrial_production, prime_rate, consumer_sentiment, new_vehicles_cpi",677,1953-02-01,2026-10-01,76.41
+2,"unemployment_rate, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+2,"all_items_cpi, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+2,"consumer_sentiment, consumer_credit",676,1953-02-01,2026-09-01,76.3
+3,"unemployment_rate, industrial_production, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+3,"unemployment_rate, all_items_cpi, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+3,"unemployment_rate, prime_rate, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+3,"unemployment_rate, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+3,"industrial_production, all_items_cpi, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+3,"industrial_production, consumer_sentiment, consumer_credit",676,1953-02-01,2026-09-01,76.3
+3,"all_items_cpi, prime_rate, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+3,"all_items_cpi, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+3,"prime_rate, consumer_sentiment, consumer_credit",676,1953-02-01,2026-09-01,76.3
+3,"consumer_sentiment, new_vehicles_cpi, consumer_credit",676,1953-02-01,2026-09-01,76.3
+4,"unemployment_rate, industrial_production, all_items_cpi, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+4,"unemployment_rate, industrial_production, prime_rate, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+4,"unemployment_rate, industrial_production, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+4,"unemployment_rate, all_items_cpi, prime_rate, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+4,"unemployment_rate, prime_rate, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+4,"industrial_production, all_items_cpi, prime_rate, consumer_sentiment",676,1953-02-01,2026-10-01,76.3
+4,"industrial_production, all_items_cpi, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+4,"industrial_production, prime_rate, consumer_sentiment, consumer_credit",676,1953-02-01,2026-09-01,76.3
+4,"industrial_production, consumer_sentiment, new_vehicles_cpi, consumer_credit",676,1953-02-01,2026-09-01,76.3
+4,"all_items_cpi, prime_rate, consumer_sentiment, new_vehicles_cpi",676,1953-02-01,2026-10-01,76.3
+4,"prime_rate, consumer_sentiment, new_vehicles_cpi, consumer_credit",676,1953-02-01,2026-09-01,76.3
+3,"unemployment_rate, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+3,"all_items_cpi, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"unemployment_rate, industrial_production, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"unemployment_rate, prime_rate, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"unemployment_rate, consumer_sentiment, new_vehicles_cpi, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"industrial_production, all_items_cpi, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"all_items_cpi, prime_rate, consumer_sentiment, consumer_credit",675,1953-02-01,2026-09-01,76.19
+4,"all_items_cpi, consumer_sentiment, new_vehicles_cpi, consumer_credit",675,1953-02-01,2026-09-01,76.19
+2,"consumer_sentiment, federal_funds_rate",672,1954-11-01,2026-10-01,75.85
+3,"industrial_production, consumer_sentiment, federal_funds_rate",672,1954-11-01,2026-10-01,75.85
+3,"prime_rate, consumer_sentiment, federal_funds_rate",672,1954-11-01,2026-10-01,75.85
+3,"consumer_sentiment, federal_funds_rate, new_vehicles_cpi",672,1954-11-01,2026-10-01,75.85
+4,"industrial_production, prime_rate, consumer_sentiment, federal_funds_rate",672,1954-11-01,2026-10-01,75.85
+4,"industrial_production, consumer_sentiment, federal_funds_rate, new_vehicles_cpi",672,1954-11-01,2026-10-01,75.85
+4,"prime_rate, consumer_sentiment, federal_funds_rate, new_vehicles_cpi",672,1954-11-01,2026-10-01,75.85
+3,"unemployment_rate, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+3,"all_items_cpi, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+3,"consumer_sentiment, federal_funds_rate, consumer_credit",671,1954-11-01,2026-09-01,75.73
+4,"unemployment_rate, industrial_production, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+4,"unemployment_rate, prime_rate, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, new_vehicles_cpi",671,1954-11-01,2026-10-01,75.73
+4,"industrial_production, all_items_cpi, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+4,"industrial_production, consumer_sentiment, federal_funds_rate, consumer_credit",671,1954-11-01,2026-09-01,75.73
+4,"all_items_cpi, prime_rate, consumer_sentiment, federal_funds_rate",671,1954-11-01,2026-10-01,75.73
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, new_vehicles_cpi",671,1954-11-01,2026-10-01,75.73
+4,"prime_rate, consumer_sentiment, federal_funds_rate, consumer_credit",671,1954-11-01,2026-09-01,75.73
+4,"consumer_sentiment, federal_funds_rate, new_vehicles_cpi, consumer_credit",671,1954-11-01,2026-09-01,75.73
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, consumer_credit",670,1954-11-01,2026-09-01,75.62
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, consumer_credit",670,1954-11-01,2026-09-01,75.62
+2,"consumer_sentiment, personal_consumption",660,1959-05-01,2026-10-01,74.49
+2,"consumer_sentiment, personal_income",660,1959-05-01,2026-10-01,74.49
+2,"consumer_sentiment, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+3,"industrial_production, consumer_sentiment, personal_consumption",660,1959-05-01,2026-10-01,74.49
+3,"industrial_production, consumer_sentiment, personal_income",660,1959-05-01,2026-10-01,74.49
+3,"industrial_production, consumer_sentiment, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+3,"prime_rate, consumer_sentiment, personal_consumption",660,1959-05-01,2026-10-01,74.49
+3,"prime_rate, consumer_sentiment, personal_income",660,1959-05-01,2026-10-01,74.49
+3,"prime_rate, consumer_sentiment, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, federal_funds_rate, personal_consumption",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, federal_funds_rate, personal_income",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, federal_funds_rate, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, personal_consumption, personal_income",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, personal_consumption, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, personal_consumption, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, personal_income, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, personal_income, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+3,"consumer_sentiment, personal_saving_rate, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, prime_rate, consumer_sentiment, personal_consumption",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, prime_rate, consumer_sentiment, personal_income",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, prime_rate, consumer_sentiment, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, federal_funds_rate, personal_consumption",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, federal_funds_rate, personal_income",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, federal_funds_rate, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, personal_consumption, personal_income",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, personal_consumption, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, personal_consumption, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, personal_income, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, personal_income, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"industrial_production, consumer_sentiment, personal_saving_rate, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, federal_funds_rate, personal_consumption",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, federal_funds_rate, personal_income",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, federal_funds_rate, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, personal_consumption, personal_income",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, personal_consumption, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, personal_consumption, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, personal_income, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, personal_income, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"prime_rate, consumer_sentiment, personal_saving_rate, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, personal_income",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, federal_funds_rate, personal_income, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, federal_funds_rate, personal_income, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, federal_funds_rate, personal_saving_rate, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, personal_consumption, personal_income, personal_saving_rate",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, personal_consumption, personal_income, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, personal_consumption, personal_saving_rate, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+4,"consumer_sentiment, personal_income, personal_saving_rate, new_vehicles_cpi",660,1959-05-01,2026-10-01,74.49
+3,"unemployment_rate, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+3,"unemployment_rate, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+3,"unemployment_rate, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+3,"all_items_cpi, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+3,"all_items_cpi, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+3,"all_items_cpi, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+3,"consumer_sentiment, personal_consumption, consumer_credit",659,1959-05-01,2026-09-01,74.38
+3,"consumer_sentiment, personal_income, consumer_credit",659,1959-05-01,2026-09-01,74.38
+3,"consumer_sentiment, personal_saving_rate, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"unemployment_rate, industrial_production, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, industrial_production, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, industrial_production, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, prime_rate, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, prime_rate, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, prime_rate, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_consumption, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_consumption, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_consumption, new_vehicles_cpi",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_income, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_income, new_vehicles_cpi",659,1959-05-01,2026-10-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_saving_rate, new_vehicles_cpi",659,1959-05-01,2026-10-01,74.38
+4,"industrial_production, all_items_cpi, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"industrial_production, all_items_cpi, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"industrial_production, all_items_cpi, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"industrial_production, consumer_sentiment, personal_consumption, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"industrial_production, consumer_sentiment, personal_income, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"industrial_production, consumer_sentiment, personal_saving_rate, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"all_items_cpi, prime_rate, consumer_sentiment, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, prime_rate, consumer_sentiment, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, prime_rate, consumer_sentiment, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, personal_consumption",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, personal_consumption, personal_income",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, personal_consumption, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, personal_consumption, new_vehicles_cpi",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, personal_income, personal_saving_rate",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, personal_income, new_vehicles_cpi",659,1959-05-01,2026-10-01,74.38
+4,"all_items_cpi, consumer_sentiment, personal_saving_rate, new_vehicles_cpi",659,1959-05-01,2026-10-01,74.38
+4,"prime_rate, consumer_sentiment, personal_consumption, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"prime_rate, consumer_sentiment, personal_income, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"prime_rate, consumer_sentiment, personal_saving_rate, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, federal_funds_rate, personal_income, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, federal_funds_rate, personal_saving_rate, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, personal_consumption, personal_income, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, personal_consumption, personal_saving_rate, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, personal_consumption, new_vehicles_cpi, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, personal_income, personal_saving_rate, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, personal_income, new_vehicles_cpi, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"consumer_sentiment, personal_saving_rate, new_vehicles_cpi, consumer_credit",659,1959-05-01,2026-09-01,74.38
+4,"unemployment_rate, consumer_sentiment, personal_consumption, consumer_credit",658,1959-05-01,2026-09-01,74.27
+4,"unemployment_rate, consumer_sentiment, personal_income, consumer_credit",658,1959-05-01,2026-09-01,74.27
+4,"unemployment_rate, consumer_sentiment, personal_saving_rate, consumer_credit",658,1959-05-01,2026-09-01,74.27
+4,"all_items_cpi, consumer_sentiment, personal_consumption, consumer_credit",658,1959-05-01,2026-09-01,74.27
+4,"all_items_cpi, consumer_sentiment, personal_income, consumer_credit",658,1959-05-01,2026-09-01,74.27
+4,"all_items_cpi, consumer_sentiment, personal_saving_rate, consumer_credit",658,1959-05-01,2026-09-01,74.27
+2,"consumer_sentiment, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"industrial_production, consumer_sentiment, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"prime_rate, consumer_sentiment, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"consumer_sentiment, federal_funds_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"consumer_sentiment, personal_consumption, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"consumer_sentiment, personal_income, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"consumer_sentiment, personal_saving_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+3,"consumer_sentiment, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+4,"industrial_production, prime_rate, consumer_sentiment, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"industrial_production, consumer_sentiment, federal_funds_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"industrial_production, consumer_sentiment, personal_consumption, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"industrial_production, consumer_sentiment, personal_income, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"industrial_production, consumer_sentiment, personal_saving_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"industrial_production, consumer_sentiment, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+4,"prime_rate, consumer_sentiment, federal_funds_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"prime_rate, consumer_sentiment, personal_consumption, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"prime_rate, consumer_sentiment, personal_income, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"prime_rate, consumer_sentiment, personal_saving_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"prime_rate, consumer_sentiment, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, federal_funds_rate, personal_income, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, federal_funds_rate, personal_saving_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, federal_funds_rate, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, personal_consumption, personal_income, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, personal_consumption, personal_saving_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, personal_consumption, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, personal_income, personal_saving_rate, gasoline_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, personal_income, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+4,"consumer_sentiment, personal_saving_rate, gasoline_cpi, new_vehicles_cpi",630,1967-02-01,2026-10-01,71.11
+3,"unemployment_rate, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+3,"all_items_cpi, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+3,"consumer_sentiment, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"unemployment_rate, industrial_production, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, prime_rate, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, consumer_sentiment, personal_consumption, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, consumer_sentiment, personal_income, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, consumer_sentiment, personal_saving_rate, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"unemployment_rate, consumer_sentiment, gasoline_cpi, new_vehicles_cpi",629,1967-02-01,2026-10-01,70.99
+4,"industrial_production, all_items_cpi, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"industrial_production, consumer_sentiment, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"all_items_cpi, prime_rate, consumer_sentiment, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"all_items_cpi, consumer_sentiment, personal_consumption, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"all_items_cpi, consumer_sentiment, personal_income, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"all_items_cpi, consumer_sentiment, personal_saving_rate, gasoline_cpi",629,1967-02-01,2026-10-01,70.99
+4,"all_items_cpi, consumer_sentiment, gasoline_cpi, new_vehicles_cpi",629,1967-02-01,2026-10-01,70.99
+4,"prime_rate, consumer_sentiment, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"consumer_sentiment, federal_funds_rate, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"consumer_sentiment, personal_consumption, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"consumer_sentiment, personal_income, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"consumer_sentiment, personal_saving_rate, gasoline_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"consumer_sentiment, gasoline_cpi, new_vehicles_cpi, consumer_credit",629,1967-02-01,2026-09-01,70.99
+4,"unemployment_rate, consumer_sentiment, gasoline_cpi, consumer_credit",628,1967-02-01,2026-09-01,70.88
+4,"all_items_cpi, consumer_sentiment, gasoline_cpi, consumer_credit",628,1967-02-01,2026-09-01,70.88
+1,total_vehicle_sales,610,1976-01-01,2026-10-01,68.85
+2,"industrial_production, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"prime_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"federal_funds_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, prime_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, federal_funds_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"industrial_production, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"prime_rate, federal_funds_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"prime_rate, personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"prime_rate, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"prime_rate, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"prime_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"prime_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"federal_funds_rate, personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"federal_funds_rate, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"federal_funds_rate, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"federal_funds_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"federal_funds_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_consumption, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_consumption, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_consumption, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_consumption, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_income, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_income, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_income, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_saving_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+3,"gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, prime_rate, federal_funds_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, prime_rate, personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, prime_rate, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, prime_rate, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, prime_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, prime_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, federal_funds_rate, personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, federal_funds_rate, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, federal_funds_rate, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, federal_funds_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, federal_funds_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_consumption, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_consumption, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_consumption, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_consumption, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_income, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_income, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_income, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_saving_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"industrial_production, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, federal_funds_rate, personal_consumption, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, federal_funds_rate, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, federal_funds_rate, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, federal_funds_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, federal_funds_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_consumption, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_consumption, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_consumption, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_consumption, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_income, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_income, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_income, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_saving_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"prime_rate, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_consumption, personal_income, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_consumption, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_consumption, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_consumption, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_income, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_income, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_income, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_saving_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"federal_funds_rate, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_consumption, personal_income, personal_saving_rate, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_consumption, personal_income, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_consumption, personal_income, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_consumption, personal_saving_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_consumption, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_consumption, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_income, personal_saving_rate, gasoline_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_income, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_income, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+4,"personal_saving_rate, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",610,1976-01-01,2026-10-01,68.85
+2,"unemployment_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+2,"all_items_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+2,"total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"unemployment_rate, industrial_production, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, all_items_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, prime_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"unemployment_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"industrial_production, all_items_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"industrial_production, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"all_items_cpi, prime_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"all_items_cpi, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"all_items_cpi, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"all_items_cpi, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"all_items_cpi, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"all_items_cpi, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"all_items_cpi, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+3,"prime_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"federal_funds_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"personal_consumption, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"personal_income, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"personal_saving_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"unemployment_rate, industrial_production, all_items_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, prime_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, industrial_production, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, prime_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, all_items_cpi, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, prime_rate, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, prime_rate, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, prime_rate, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, prime_rate, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, prime_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, prime_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, federal_funds_rate, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, federal_funds_rate, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, federal_funds_rate, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, federal_funds_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, federal_funds_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_consumption, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_consumption, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_consumption, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_consumption, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_income, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_income, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_income, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_saving_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"unemployment_rate, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, prime_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, all_items_cpi, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"industrial_production, prime_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"industrial_production, federal_funds_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"industrial_production, personal_consumption, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"industrial_production, personal_income, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"industrial_production, personal_saving_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"industrial_production, gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"industrial_production, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"all_items_cpi, prime_rate, federal_funds_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, prime_rate, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, prime_rate, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, prime_rate, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, prime_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, prime_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, federal_funds_rate, personal_consumption, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, federal_funds_rate, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, federal_funds_rate, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, federal_funds_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, federal_funds_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_consumption, personal_income, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_consumption, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_consumption, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_consumption, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_income, personal_saving_rate, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_income, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_income, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_saving_rate, gasoline_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"all_items_cpi, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",609,1976-01-01,2026-10-01,68.74
+4,"prime_rate, federal_funds_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"prime_rate, personal_consumption, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"prime_rate, personal_income, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"prime_rate, personal_saving_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"prime_rate, gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"prime_rate, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"federal_funds_rate, personal_consumption, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"federal_funds_rate, personal_income, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"federal_funds_rate, personal_saving_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"federal_funds_rate, gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"federal_funds_rate, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_consumption, personal_income, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_consumption, personal_saving_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_consumption, gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_consumption, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_income, personal_saving_rate, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_income, gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_income, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_saving_rate, gasoline_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"personal_saving_rate, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+4,"gasoline_cpi, new_vehicles_cpi, total_vehicle_sales, consumer_credit",609,1976-01-01,2026-09-01,68.74
+3,"unemployment_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+3,"all_items_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, industrial_production, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, all_items_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, prime_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, federal_funds_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, personal_consumption, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, personal_income, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, personal_saving_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, gasoline_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"unemployment_rate, new_vehicles_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"industrial_production, all_items_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, prime_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, federal_funds_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, personal_consumption, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, personal_income, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, personal_saving_rate, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, gasoline_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+4,"all_items_cpi, new_vehicles_cpi, total_vehicle_sales, consumer_credit",608,1976-01-01,2026-09-01,68.62
+2,"consumer_sentiment, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"industrial_production, consumer_sentiment, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"prime_rate, consumer_sentiment, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"consumer_sentiment, federal_funds_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"consumer_sentiment, personal_consumption, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"consumer_sentiment, personal_income, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"consumer_sentiment, personal_saving_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"consumer_sentiment, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"consumer_sentiment, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, prime_rate, consumer_sentiment, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, consumer_sentiment, federal_funds_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, consumer_sentiment, personal_consumption, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, consumer_sentiment, personal_income, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, consumer_sentiment, personal_saving_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, consumer_sentiment, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"industrial_production, consumer_sentiment, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"prime_rate, consumer_sentiment, federal_funds_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"prime_rate, consumer_sentiment, personal_consumption, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"prime_rate, consumer_sentiment, personal_income, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"prime_rate, consumer_sentiment, personal_saving_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"prime_rate, consumer_sentiment, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"prime_rate, consumer_sentiment, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, federal_funds_rate, personal_income, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, federal_funds_rate, personal_saving_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, federal_funds_rate, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, federal_funds_rate, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_consumption, personal_income, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_consumption, personal_saving_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_consumption, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_consumption, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_income, personal_saving_rate, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_income, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_income, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_saving_rate, gasoline_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, personal_saving_rate, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+4,"consumer_sentiment, gasoline_cpi, new_vehicles_cpi, total_vehicle_sales",594,1976-02-01,2026-10-01,67.04
+3,"unemployment_rate, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+3,"all_items_cpi, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+3,"consumer_sentiment, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"unemployment_rate, industrial_production, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, prime_rate, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, consumer_sentiment, personal_consumption, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, consumer_sentiment, personal_income, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, consumer_sentiment, personal_saving_rate, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, consumer_sentiment, gasoline_cpi, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"unemployment_rate, consumer_sentiment, new_vehicles_cpi, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"industrial_production, all_items_cpi, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"industrial_production, consumer_sentiment, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"all_items_cpi, prime_rate, consumer_sentiment, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"all_items_cpi, consumer_sentiment, personal_consumption, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"all_items_cpi, consumer_sentiment, personal_income, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"all_items_cpi, consumer_sentiment, personal_saving_rate, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"all_items_cpi, consumer_sentiment, gasoline_cpi, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"all_items_cpi, consumer_sentiment, new_vehicles_cpi, total_vehicle_sales",593,1976-02-01,2026-10-01,66.93
+4,"prime_rate, consumer_sentiment, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"consumer_sentiment, federal_funds_rate, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"consumer_sentiment, personal_consumption, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"consumer_sentiment, personal_income, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"consumer_sentiment, personal_saving_rate, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"consumer_sentiment, gasoline_cpi, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"consumer_sentiment, new_vehicles_cpi, total_vehicle_sales, consumer_credit",593,1976-02-01,2026-09-01,66.93
+4,"unemployment_rate, consumer_sentiment, total_vehicle_sales, consumer_credit",592,1976-02-01,2026-09-01,66.82
+4,"all_items_cpi, consumer_sentiment, total_vehicle_sales, consumer_credit",592,1976-02-01,2026-09-01,66.82
+1,vehicle_parts_cpi,429,1991-01-01,2026-10-01,48.42
+2,"unemployment_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"industrial_production, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"all_items_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+2,"vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, industrial_production, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, all_items_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"unemployment_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, all_items_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"industrial_production, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"all_items_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"prime_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"consumer_sentiment, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"federal_funds_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"federal_funds_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"federal_funds_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"federal_funds_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+3,"gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+3,"new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, all_items_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, industrial_production, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, all_items_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, prime_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, consumer_sentiment, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, federal_funds_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, federal_funds_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, federal_funds_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, federal_funds_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"unemployment_rate, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, prime_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, all_items_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, prime_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, consumer_sentiment, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, federal_funds_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, federal_funds_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, federal_funds_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, federal_funds_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"industrial_production, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, consumer_sentiment, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, prime_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, consumer_sentiment, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, federal_funds_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, federal_funds_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, federal_funds_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, federal_funds_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"all_items_cpi, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, federal_funds_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, consumer_sentiment, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, federal_funds_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, federal_funds_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, federal_funds_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, federal_funds_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"prime_rate, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, federal_funds_rate, personal_consumption, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, federal_funds_rate, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, federal_funds_rate, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, federal_funds_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_consumption, personal_income, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_consumption, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_consumption, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_consumption, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_consumption, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_income, personal_saving_rate, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_income, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_income, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_income, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_consumption, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_income, personal_saving_rate, gasoline_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_income, personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_income, personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_income, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_income, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_income, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_saving_rate, gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi",429,1991-01-01,2026-10-01,48.42
+4,"personal_saving_rate, gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+4,"gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales",429,1991-01-01,2026-10-01,48.42
+2,"vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"unemployment_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"industrial_production, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"all_items_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"prime_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"consumer_sentiment, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"federal_funds_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+3,"vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, industrial_production, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, all_items_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, prime_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, consumer_sentiment, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, federal_funds_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"unemployment_rate, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, all_items_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, prime_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, consumer_sentiment, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, federal_funds_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"industrial_production, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, prime_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, consumer_sentiment, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, federal_funds_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"all_items_cpi, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, consumer_sentiment, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, federal_funds_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"prime_rate, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, federal_funds_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"consumer_sentiment, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"federal_funds_rate, personal_consumption, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"federal_funds_rate, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"federal_funds_rate, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"federal_funds_rate, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"federal_funds_rate, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"federal_funds_rate, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_consumption, personal_income, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_consumption, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_consumption, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_consumption, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_consumption, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_income, personal_saving_rate, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_income, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_income, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_income, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_saving_rate, gasoline_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_saving_rate, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"personal_saving_rate, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"gasoline_cpi, new_vehicles_cpi, vehicle_parts_cpi, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"gasoline_cpi, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31
+4,"new_vehicles_cpi, vehicle_parts_cpi, total_vehicle_sales, consumer_credit",428,1991-01-01,2026-09-01,48.31

@@ -1,0 +1,17 @@
+USED-CAR CPI FORECASTING — PHASE 2.1 SUMMARY
+====================================================
+Source: used_car_cpi_1953_2026_6predictors.csv
+Training: 1953-01-01 to 2024-09-01 (861 observed values)
+Validation: 2024-10-01 to 2025-09-01 (12 observed values)
+Test: 2025-10-01 to 2026-09-01 (11 observed values)
+Missing test month: October 2025
+
+Baseline validation metrics:
+                 n       MAE      RMSE  MAPE_percent  sMAPE_percent
+model                                                              
+seasonal_naive  12  5.873667  6.858818      3.216531       3.223670
+drift           12  6.528107  6.878064      3.543035       3.613839
+naive           12  7.640167  8.027517      4.146636       4.243441
+
+Best baseline by validation RMSE: seasonal_naive
+Test metrics were not calculated. Test set remains locked.

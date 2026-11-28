@@ -7,3 +7,9 @@ dist/
 .DS_Store
 .vscode/
 .idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
