@@ -1,0 +1,10 @@
+USED-CAR CPI — PHASE 1B DIAGNOSTICS
+=============================================
+Source file: used_car_cpi_1953_2026_6predictors.csv
+Observed rows: 884
+Calendar months: 885
+Date range: 1953-01-01 to 2026-09-01
+Missing target months: 2025-10
+Target: used_cars_cpi
+Predictors: industrial_production, prime_rate, new_vehicles_cpi, unemployment_rate, all_items_cpi, consumer_credit
+No missing target observations were imputed.

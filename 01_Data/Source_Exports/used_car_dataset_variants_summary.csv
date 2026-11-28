@@ -1,0 +1,5 @@
+dataset,rows,columns,predictors,start,end
+target_only_full_history,886,1,0,1953-01-01,2026-10-01
+max_coverage_target_plus_best_predictor,886,2,1,1953-01-01,2026-10-01
+long_history_core,671,7,6,1954-11-01,2026-10-01
+rich_all_predictors_complete_case,428,15,14,1991-01-01,2026-09-01

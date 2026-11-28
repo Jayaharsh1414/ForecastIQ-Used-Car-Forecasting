@@ -9,6 +9,7 @@ import {
   CarFront, ChevronDown, CircleHelp, Database, Download, ExternalLink, FileChartLine,
   Gauge, Info, Layers3, Menu, Search, ShieldCheck, SlidersHorizontal, TrendingUp
 } from 'lucide-react'
+import Backtesting from './components/Backtesting'
 import DATA from './data/project-data.json'
 import './styles.css'
 
@@ -17,7 +18,7 @@ const month = s => new Date(`${s}-01T00:00:00`).toLocaleDateString('en-US',{mont
 const short = s => s.slice(0,4)
 const NAV = [
   ['overview','Overview',Gauge],['history','Historical & EDA',Activity],['models','Model Lab',BrainCircuit],
-  ['forecast','Forecast',TrendingUp],['data','Data Explorer',Database],['method','Methodology',BookOpen]
+  ['backtesting','Backtesting',BarChart3],['forecast','Forecast',TrendingUp],['data','Data Explorer',Database],['method','Methodology',BookOpen]
 ]
 function App(){
  const [page,setPage]=useState('overview'),[range,setRange]=useState('all'),[indicator,setIndicator]=useState('newVehiclesCPI'),[mobile,setMobile]=useState(false)
@@ -40,6 +41,7 @@ function App(){
     {page==='overview'&&<Overview go={go} latest={latest} delta={delta} pct={pct} hist={hist} range={range} setRange={setRange}/>}
     {page==='history'&&<History hist={hist} range={range} setRange={setRange}/>}
     {page==='models'&&<Models/>}
+    {page==='backtesting'&&<Backtesting/>}
     {page==='forecast'&&<Forecast/>}
     {page==='data'&&<DataExplorer indicator={indicator} setIndicator={setIndicator}/>}
     {page==='method'&&<Methodology/>}

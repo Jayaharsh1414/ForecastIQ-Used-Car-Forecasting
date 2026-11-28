@@ -1,0 +1,16 @@
+variable,non_missing,missing,missing_pct,first_available,last_available
+used_cars_cpi,886,0,0.0,1953-01-01,2026-10-01
+industrial_production,886,0,0.0,1953-01-01,2026-10-01
+prime_rate,886,0,0.0,1953-01-01,2026-10-01
+new_vehicles_cpi,886,0,0.0,1953-01-01,2026-10-01
+all_items_cpi,885,1,0.11,1953-01-01,2026-10-01
+unemployment_rate,885,1,0.11,1953-01-01,2026-10-01
+consumer_credit,885,1,0.11,1953-01-01,2026-09-01
+federal_funds_rate,868,18,2.03,1954-07-01,2026-10-01
+personal_saving_rate,814,72,8.13,1959-01-01,2026-10-01
+personal_consumption,814,72,8.13,1959-01-01,2026-10-01
+personal_income,814,72,8.13,1959-01-01,2026-10-01
+gasoline_cpi,718,168,18.96,1967-01-01,2026-10-01
+consumer_sentiment,677,209,23.59,1953-02-01,2026-10-01
+total_vehicle_sales,610,276,31.15,1976-01-01,2026-10-01
+vehicle_parts_cpi,429,457,51.58,1991-01-01,2026-10-01

@@ -1,0 +1,16 @@
+variable,series_id,description,status,first_month,last_month,observations
+used_cars_cpi,CUSR0000SETA02,Used Cars and Trucks CPI — target,OK,1953-01-01,2026-10-01,886
+unemployment_rate,UNRATE,US unemployment rate,OK,1953-01-01,2026-10-01,885
+industrial_production,INDPRO,Industrial production index,OK,1953-01-01,2026-10-01,886
+all_items_cpi,CPIAUCSL,Consumer Price Index for All Urban Consumers,OK,1953-01-01,2026-10-01,885
+prime_rate,MPRIME,Bank prime loan rate,OK,1953-01-01,2026-10-01,886
+consumer_sentiment,UMCSENT,University of Michigan consumer sentiment,OK,1953-02-01,2026-10-01,677
+federal_funds_rate,FEDFUNDS,Effective federal funds rate,OK,1954-07-01,2026-10-01,868
+personal_consumption,PCE,Personal consumption expenditures,OK,1959-01-01,2026-10-01,814
+personal_income,PI,Personal income,OK,1959-01-01,2026-10-01,814
+personal_saving_rate,PSAVERT,Personal saving rate,OK,1959-01-01,2026-10-01,814
+gasoline_cpi,CUSR0000SETB01,Gasoline CPI,OK,1967-01-01,2026-10-01,718
+new_vehicles_cpi,CUSR0000SETA01,New vehicles CPI,OK,1953-01-01,2026-10-01,886
+vehicle_parts_cpi,CUSR0000SETC,Motor vehicle parts and equipment CPI,OK,1991-01-01,2026-10-01,429
+total_vehicle_sales,TOTALSA,"Total vehicle sales, SAAR",OK,1976-01-01,2026-10-01,610
+consumer_credit,TOTALSL,Total consumer credit owned and securitized,OK,1953-01-01,2026-09-01,885
